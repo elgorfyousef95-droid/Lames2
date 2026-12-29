@@ -82,10 +82,55 @@ body:after{background:radial-gradient(ellipse at 50% 0,transparent 0,rgba(5,4,12
 @media(max-width:720px){.song-shell{grid-template-columns:1fr}.song-disc{width:175px}.hero{background:radial-gradient(ellipse at 50% 25%,#57314e 0,#211329 52%,#0b0913 100%)}}
 @media(prefers-reduced-motion:reduce){.song-disc,.song-bars i{animation:none!important}}
 
+
+/* LILO EXPERIENCE — premium chapter layout */
+:root{--bg:#100a16;--pink:#f5a9c6;--rose:#b95882;--gold:#f4d8a8;--line:rgba(255,222,237,.17)}
+body{background:#100a16;color:#fff7fb}
+body:before{background:radial-gradient(ellipse at 12% 8%,rgba(115,53,86,.48),transparent 38%),radial-gradient(ellipse at 88% 55%,rgba(51,43,93,.38),transparent 42%),linear-gradient(145deg,#100a16,#1b1021 58%,#0d0a17);transform:none}
+.topbar{padding:12px clamp(16px,4vw,58px);background:rgba(12,8,18,.9);border-bottom:1px solid rgba(255,220,237,.1)}
+.hero{min-height:100svh;padding:130px 20px 90px;background:linear-gradient(145deg,rgba(13,7,18,.58),rgba(29,11,26,.52)),url('https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=2000&q=82') center/cover no-repeat}
+.hero h1{font-size:clamp(64px,12vw,132px);text-shadow:0 14px 65px rgba(241,148,187,.32)}
+.hero-sub{max-width:680px;font-size:clamp(16px,2.3vw,22px)}
+.section{padding:clamp(76px,9vw,125px) clamp(18px,6vw,90px);background:linear-gradient(180deg,rgba(12,8,17,.94),rgba(17,10,22,.96))}
+.section:nth-of-type(even){background:linear-gradient(145deg,rgba(37,15,35,.88),rgba(12,10,23,.94)),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=75') center/cover}
+.section-head h2{font-size:clamp(32px,5.4vw,54px)}
+.glass{background:linear-gradient(145deg,rgba(54,29,51,.72),rgba(20,15,30,.82));border-color:rgba(255,220,237,.15);box-shadow:0 22px 70px rgba(0,0,0,.2)}
+.btn.primary{background:linear-gradient(120deg,#e88eb3,#a64d79);box-shadow:0 12px 36px rgba(191,76,126,.24)}
+.intro{background:linear-gradient(145deg,rgba(10,6,15,.78),rgba(25,9,22,.68)),url('https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=2000&q=85') center/cover}
+.intro-inner{width:min(92vw,680px);padding:clamp(26px,5vw,54px);border:1px solid rgba(255,225,238,.2);border-radius:30px;background:rgba(20,10,23,.58);backdrop-filter:blur(18px);box-shadow:0 28px 90px #0007}
+#startExperience{margin-top:14px;min-width:230px;font-size:15px;padding:14px 26px}
+.intro-note{display:block;color:#d9b6c9;font-size:11px;margin-top:14px}
+.timeline{max-width:940px;margin:auto;display:grid;gap:14px}
+.timeline-item{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;padding:24px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(110deg,rgba(74,35,62,.55),rgba(23,16,32,.85))}
+.timeline-date{font-family:Georgia,serif;color:#f3a6c4;font-size:14px;direction:ltr;text-align:center}
+.timeline-item h3{margin:0 0 6px;color:#ffe1ed;font-size:18px}.timeline-item p{margin:0;color:#d9c4cf;font-size:13px;line-height:1.9}
+.mood-grid,.date-grid{max-width:1050px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.mood-card,.date-card{padding:26px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,rgba(75,39,66,.7),rgba(21,15,30,.9));text-align:center;transition:.25s}
+.mood-card:hover,.date-card:hover{transform:translateY(-5px);border-color:#e79ab9}
+.mood-card .symbol,.date-card .symbol{font-size:35px;color:#f1a8c5}.mood-card h3,.date-card h3{margin:8px 0;color:#ffe4ee}.mood-card p,.date-card p{font-size:13px;line-height:1.9;color:#d9c4d0}
+.choice-result{max-width:820px;margin:20px auto 0;padding:22px;border-radius:18px;border:1px solid rgba(243,169,199,.3);background:#ffffff08;text-align:center;color:#ffe1ed;line-height:2;min-height:72px}
+.quiz-box{max-width:850px;margin:auto;padding:clamp(22px,4vw,42px);border:1px solid var(--line);border-radius:26px;background:linear-gradient(145deg,rgba(63,30,56,.8),rgba(19,14,28,.92));text-align:center}
+.quiz-question{font-size:clamp(20px,3vw,29px);color:#ffe3ed;line-height:1.9;margin:5px 0 20px}
+.quiz-answer{border:1px solid var(--line);border-radius:14px;padding:12px 18px;background:#ffffff0b;color:#fff0f6;transition:.2s}
+.quiz-answer:hover{background:#d77da433;border-color:#e89fbd}
+.quiz-feedback{min-height:32px;margin-top:16px;color:#f4b9d0}
+.music-room{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:start}
+.music-panel{padding:22px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,rgba(71,35,61,.78),rgba(17,14,27,.94))}
+.music-panel iframe{width:100%;height:450px;border:0;border-radius:16px;background:#17101d}
+.album-tracks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.track-name{padding:10px 12px;border-radius:12px;background:#ffffff09;color:#f4dce7;font-size:12px;border:1px solid rgba(255,255,255,.07)}
+.track-name span{color:#efa8c5;margin-left:6px}
+.music-panel h3{color:#ffe3ed;margin:5px 0 10px}.music-panel p{font-size:13px;color:#d9c4cf;line-height:1.9}
+.music-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.original-lyrics{white-space:pre-line;line-height:2.1;color:#f0dce6;font-size:14px;background:#ffffff08;border-radius:16px;padding:18px}
+.music-hint{font-size:11px;color:#cdb4c3;line-height:1.8;margin-top:12px}
+@media(max-width:850px){.music-room{grid-template-columns:1fr}.music-panel iframe{height:390px}.mood-grid,.date-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.timeline-item{grid-template-columns:1fr;gap:8px;padding:19px}.timeline-date{text-align:right}.mood-grid,.date-grid{grid-template-columns:1fr}.album-tracks{grid-template-columns:1fr 1fr}.hero h1{font-size:clamp(58px,16vw,86px)}.section{padding:75px 18px}.intro-inner{padding:26px 18px}}
+
 </style></head>
 <body>
-<div class="intro" id="intro"><div class="intro-inner"><div class="intro-heart">♡</div><h2>Lilo <span style="color:#ef9fbd">&</span> Youssef</h2><p>في هدية صغيرة.. مستنياكي يا ليلو</p><div class="progress"></div><small style="color:#cba9bb">MADE WITH LOVE · 2027</small></div></div>
-<header class="topbar"><a class="brand" href="#home">LILO <b>♥</b> YOUSSEF</a><nav class="nav"><a href="#story">حكايتنا</a><a href="#gallery">لحظات</a><a href="#reasons">ليه إنتِ؟</a><a href="#letter">رسالتي</a><a href="#wishes">وعودي</a><a href="#poetry">أشعار</a><a href="#surprises">مفاجآت</a><a href="#song">أغنيتنا</a></nav><button class="iconbtn menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button><div class="top-actions"><button class="iconbtn" id="musicBtn" title="تشغيل الموسيقى الهادئة">♫</button><button class="iconbtn" id="installBtn" title="تثبيت التطبيق" hidden>↓</button></div></header><div class="menu-backdrop" id="menuBackdrop"></div><aside class="mobile-menu" id="mobileMenu" aria-hidden="true"><div class="menu-head"><span class="brand">LILO <b>♥</b> YOUSSEF</span><button class="iconbtn" id="menuClose" aria-label="إغلاق القائمة">×</button></div><p class="menu-caption">عالم صغير معمول بحب</p><nav><a href="#home">البداية</a><a href="#story">حكايتنا</a><a href="#gallery">ألبوم اللحظات</a><a href="#reasons">ليه إنتِ؟</a><a href="#letter">رسالتي</a><a href="#wishes">وعودي</a><a href="#your-note">أمنيتك</a><a href="#poetry">ركن الشعر</a><a href="#memories">حاجات بتفرّح</a><a href="#surprises">المفاجآت</a><a href="#secret">الصندوق السري</a><a href="#song">أغنيتنا</a></nav><div class="offline-status" id="offlineStatus">جاري تجهيز المحتوى للاستخدام بدون إنترنت…</div><button class="btn" id="menuMusic">تشغيل / إيقاف الموسيقى ♫</button></aside>
+<div class="intro" id="intro"><div class="intro-inner"><div class="intro-heart">♡</div><div class="eyebrow">A PRIVATE WORLD · JUST FOR YOU</div><h2>Lilo <span style="color:#ef9fbd">&</span> Youssef</h2><p>كل تفصيلة هنا معمولة علشانك يا ليلو.<br>خدي نفس… وابدئي حكايتنا.</p><div class="progress"></div><button class="btn primary" id="startExperience">ابدئي الحكاية وشغّلي الموسيقى ♡</button><small class="intro-note">الصوت هيبدأ بعد أول ضغطة منك، لأن الموبايل بيمنع التشغيل التلقائي قبل التفاعل.</small></div></div>
+<header class="topbar"><a class="brand" href="#home">LILO <b>♥</b> YOUSSEF</a><nav class="nav"><a href="#story">حكايتنا</a><a href="#gallery">لحظات</a><a href="#reasons">ليه إنتِ؟</a><a href="#letter">رسالتي</a><a href="#wishes">وعودي</a><a href="#poetry">أشعار</a><a href="#surprises">مفاجآت</a><a href="#journey">رحلتنا</a><a href="#mood">مزاجك</a><a href="#quiz">لعبتنا</a><a href="#song">الموسيقى</a></nav><button class="iconbtn menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button><div class="top-actions"><button class="iconbtn" id="musicBtn" title="تشغيل الموسيقى الهادئة">♫</button><button class="iconbtn" id="installBtn" title="تثبيت التطبيق" hidden>↓</button></div></header><div class="menu-backdrop" id="menuBackdrop"></div><aside class="mobile-menu" id="mobileMenu" aria-hidden="true"><div class="menu-head"><span class="brand">LILO <b>♥</b> YOUSSEF</span><button class="iconbtn" id="menuClose" aria-label="إغلاق القائمة">×</button></div><p class="menu-caption">عالم صغير معمول بحب</p><nav><a href="#home">البداية</a><a href="#story">حكايتنا</a><a href="#gallery">ألبوم اللحظات</a><a href="#reasons">ليه إنتِ؟</a><a href="#letter">رسالتي</a><a href="#wishes">وعودي</a><a href="#your-note">أمنيتك</a><a href="#poetry">ركن الشعر</a><a href="#memories">حاجات بتفرّح</a><a href="#surprises">المفاجآت</a><a href="#secret">الصندوق السري</a><a href="#journey">رحلتنا</a><a href="#mood">اختاري مزاجك</a><a href="#dates">أفكار خروجات</a><a href="#quiz">لعبتنا</a><a href="#song">مكتبة الأغاني</a></nav><div class="offline-status" id="offlineStatus">جاري تجهيز المحتوى للاستخدام بدون إنترنت…</div><button class="btn" id="menuMusic">تشغيل / إيقاف الموسيقى ♫</button></aside>
 <main>
 <section class="hero" id="home"><span class="spark s1">✧</span><span class="spark s2">♡</span><span class="spark s3">✦</span><span class="spark s4">✧</span><div class="hero-inner"><div class="eyebrow">✦ &nbsp; A NEW YEAR, A NEW CHAPTER &nbsp; ✦</div><h1 class="serif">Lilo <span>&</span><br>Youssef</h1><p class="hero-sub">إلى ليلو.. أجمل صدفة، وأحنّ اسم،<br>وأمنية نفسي أشوفها بتكبر مع كل سنة جديدة.</p><div class="hero-cta"><a class="btn primary" href="#letter">افتحي رسالتك يا ليلو ♡</a><a class="btn" href="#story">ابدئي الحكاية</a></div></div><div class="scrollhint">SCROLL TO OUR STORY</div></section>
 <section class="section" id="story"><div class="section-head"><div class="kicker">OUR STORY</div><h2>حكاية اسمين.. وقلب واحد</h2><p>مش لازم تكون الحكاية شبه الأفلام.. كفاية إنها تكون حقيقية، فيها اهتمام وضحكة ودعوة حلوة.</p></div><div class="story-grid"><div class="photo-card"><div class="photo-caption"><small>A LITTLE PLACE IN MY HEART</small><h3>مكانك محفوظ يا ليلو</h3></div></div><div class="glass story-copy"><h3>يا ليلو،</h3><p>يمكن الهدية دي شاشة وصور وكلام، لكن اللي وراها إحساس أكبر من أي تصميم. عملتلك عالم صغير باسمنا، علشان أول أيام السنة الجديدة تفتكري إن فيه حد اختار يفرحك ويعمل حاجة مخصوص علشان يشوف ابتسامتك.</p><p>نفسي السنة الجديدة تكون أحنّ عليكي، مليانة راحة ونجاح وضحك وأيام تستاهل تتحكي. وكل خطوة حلوة فيها تكون بداية لحاجة أجمل.</p><div class="signature">With love, Youssef ♡</div></div></div></section>
