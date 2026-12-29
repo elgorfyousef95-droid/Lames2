@@ -127,10 +127,53 @@ body:before{background:radial-gradient(ellipse at 12% 8%,rgba(115,53,86,.48),tra
 @media(max-width:850px){.music-room{grid-template-columns:1fr}.music-panel iframe{height:390px}.mood-grid,.date-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.timeline-item{grid-template-columns:1fr;gap:8px;padding:19px}.timeline-date{text-align:right}.mood-grid,.date-grid{grid-template-columns:1fr}.album-tracks{grid-template-columns:1fr 1fr}.hero h1{font-size:clamp(58px,16vw,86px)}.section{padding:75px 18px}.intro-inner{padding:26px 18px}}
 
+
+/* GRAND REBUILD — Lilo Private Universe */
+:root{--night:#080711;--plum:#241128;--champagne:#f7dfbd;--blush:#ffb6d0;--hot:#df729e}
+body{background:#080711;color:#fff8fc}
+body:before{background:radial-gradient(ellipse at 12% 18%,#52223f 0,transparent 32%),radial-gradient(ellipse at 85% 58%,#28204e 0,transparent 38%),radial-gradient(ellipse at 50% 100%,#31172c 0,transparent 45%),#080711}
+.topbar{padding:13px clamp(16px,4vw,64px);border-bottom:1px solid #ffffff17;background:rgba(8,6,16,.78)}
+.brand{font-size:20px;letter-spacing:1.5px;text-shadow:0 0 24px #f2a4c555}
+.hero{min-height:100svh;padding-top:145px;background:radial-gradient(ellipse at 50% 43%,#5b2d4b88 0,transparent 38%),linear-gradient(140deg,#0a0813,#211126 55%,#0a0913)}
+.hero-inner{max-width:1000px}.hero h1{font-size:clamp(65px,13vw,145px);letter-spacing:-5px;text-shadow:0 12px 65px #e87eaa55}
+.hero-sub{max-width:660px}.eyebrow{border-color:#e9a7c55e;background:#32172e99;box-shadow:0 0 32px #e18ab322}
+.section{padding:clamp(80px,9vw,130px) clamp(18px,6vw,100px);background:linear-gradient(180deg,#0c0914eF,#100b19f2)}
+.section:nth-of-type(even){background:radial-gradient(ellipse at 80% 10%,#48213b66,transparent 50%),linear-gradient(135deg,#171020,#0b0914)}
+.section-head{margin-bottom:55px}.section h2{letter-spacing:-.7px}
+.glass{border:1px solid #f6d4e51c;background:linear-gradient(145deg,#3a203caa,#16111feF);box-shadow:0 24px 80px #0005, inset 0 1px #ffffff0c}
+.btn{border-radius:14px;padding:13px 22px}.btn.primary{background:linear-gradient(120deg,#f0a6c2,#a84d78);color:#1b0c18;font-weight:850;box-shadow:0 12px 36px #d76b9b44}
+.intro{background:radial-gradient(ellipse at center,#522a48 0,#1b1024 46%,#080711 100%);overflow:hidden}
+.intro:before,.intro:after{content:"";position:absolute;width:min(85vw,720px);aspect-ratio:1;border:1px solid #f5bdd52a;border-radius:50%;box-shadow:0 0 100px #f1a0c51c,inset 0 0 100px #f1a0c51c;animation:grandOrbit 22s linear infinite}
+.intro:after{width:min(65vw,540px);animation-direction:reverse;animation-duration:16s;border-style:dashed}
+.intro-inner{position:relative;z-index:2;max-width:650px}.intro h2{font-size:clamp(45px,10vw,82px);text-shadow:0 0 45px #f2a2c54f}.intro-heart{font-size:62px}
+.intro-note{display:block;max-width:420px;margin:18px auto 0;color:#d9bacb;font-size:11px;line-height:1.9}
+.grand-wrap{max-width:1180px;margin:auto}
+.grand-kicker{font-size:11px;letter-spacing:4px;color:#e9a9c5;font-weight:800}
+.grand-title{font-size:clamp(28px,5vw,54px);line-height:1.35;margin:12px 0;color:#fff0f7}
+.universe-panel{position:relative;overflow:hidden;padding:clamp(24px,5vw,54px);border-radius:30px;border:1px solid #f4c8dd2b;background:radial-gradient(ellipse at 85% 0,#78405a55,transparent 40%),linear-gradient(135deg,#2a1730ed,#100d1bfa);box-shadow:0 30px 100px #0006}
+.universe-panel:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #f7c8dd24;border-radius:50%;left:-100px;bottom:-150px;box-shadow:0 0 0 35px #f7c8dd08,0 0 0 70px #f7c8dd05}
+.universe-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.universe-link{position:relative;z-index:1;min-height:165px;padding:23px 18px;border:1px solid #f5d3e51c;border-radius:20px;background:#ffffff09;display:flex;flex-direction:column;justify-content:space-between;transition:.3s}
+.universe-link:hover{transform:translateY(-7px);background:#e78db51c;border-color:#f2b4ce77}
+.universe-link b{font-size:17px;color:#ffe1ed}.universe-link span{font-size:12px;color:#d7bdca;line-height:1.8}.universe-symbol{font-size:28px;color:#f4b4ce}
+.grand-two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grand-card{padding:clamp(22px,4vw,38px);border-radius:24px;border:1px solid #f2cce01f;background:linear-gradient(145deg,#321b35dd,#13101df2)}
+.grand-card h3{color:#ffdae8;font-size:23px;margin:8px 0}.grand-card p{color:#d9c6d1;line-height:2}
+.dream-buttons{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.dream-buttons button{border:1px solid #f1bfd533;border-radius:30px;background:#ffffff0b;color:#ffdfeb;padding:10px 15px}.dream-buttons button.active{background:#e78db533;border-color:#f5b6d0}
+.dream-result{min-height:62px;margin-top:20px;padding:16px;border-radius:14px;background:#ffffff09;color:#ffe4ef;line-height:2}
+.message-stack{display:grid;gap:10px;margin-top:20px}.message-row{display:flex;gap:10px;align-items:center;padding:13px 15px;border:1px solid #ffffff12;border-radius:14px;background:#ffffff08;color:#f8dce8}.message-row span{color:#eaa8c2;font-size:11px;letter-spacing:1px}
+.grand-input{width:100%;padding:14px 16px;border-radius:14px;border:1px solid #f2c8dc38;background:#0b0914;color:#fff;font:inherit;outline:none}.grand-input:focus{border-color:#f3a9c7;box-shadow:0 0 0 3px #e78db51c}
+.grand-note-list{display:grid;gap:9px;margin-top:17px}.grand-note{padding:14px 16px;border-right:3px solid #e99bbb;background:#ffffff09;border-radius:12px;color:#f7dce8;line-height:1.9;overflow-wrap:anywhere}
+.grand-footnote{color:#bda8b6;font-size:11px;line-height:1.8;margin-top:14px}
+.intro .progress{width:min(70vw,250px);height:3px;border-radius:4px;background:#ffffff24}.intro .progress:after{background:linear-gradient(90deg,#f7dfbd,#f1a4c5,#d76a9a)}
+@keyframes grandOrbit{to{transform:rotate(360deg)}}
+@media(max-width:850px){.universe-grid{grid-template-columns:1fr 1fr}.grand-two{grid-template-columns:1fr}.hero h1{letter-spacing:-2px}}
+@media(max-width:500px){.universe-grid{grid-template-columns:1fr 1fr;gap:9px}.universe-link{min-height:145px;padding:15px 12px}.universe-link b{font-size:14px}.universe-link span{font-size:11px}.intro:before{width:95vw}.intro:after{width:75vw}}
+
 </style></head>
 <body>
 <div class="intro" id="intro"><div class="intro-inner"><div class="intro-heart">♡</div><div class="eyebrow">A PRIVATE WORLD · JUST FOR YOU</div><h2>Lilo <span style="color:#ef9fbd">&</span> Youssef</h2><p>كل تفصيلة هنا معمولة علشانك يا ليلو.<br>خدي نفس… وابدئي حكايتنا.</p><div class="progress"></div><button class="btn primary" id="startExperience">ابدئي الحكاية وشغّلي الموسيقى ♡</button><small class="intro-note">الصوت هيبدأ بعد أول ضغطة منك، لأن الموبايل بيمنع التشغيل التلقائي قبل التفاعل.</small></div></div>
-<header class="topbar"><a class="brand" href="#home">LILO <b>♥</b> YOUSSEF</a><nav class="nav"><a href="#story">حكايتنا</a><a href="#gallery">لحظات</a><a href="#reasons">ليه إنتِ؟</a><a href="#letter">رسالتي</a><a href="#wishes">وعودي</a><a href="#poetry">أشعار</a><a href="#surprises">مفاجآت</a><a href="#journey">رحلتنا</a><a href="#mood">مزاجك</a><a href="#quiz">لعبتنا</a><a href="#song">الموسيقى</a></nav><button class="iconbtn menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button><div class="top-actions"><button class="iconbtn" id="musicBtn" title="تشغيل الموسيقى الهادئة">♫</button><button class="iconbtn" id="installBtn" title="تثبيت التطبيق" hidden>↓</button></div></header><div class="menu-backdrop" id="menuBackdrop"></div><aside class="mobile-menu" id="mobileMenu" aria-hidden="true"><div class="menu-head"><span class="brand">LILO <b>♥</b> YOUSSEF</span><button class="iconbtn" id="menuClose" aria-label="إغلاق القائمة">×</button></div><p class="menu-caption">عالم صغير معمول بحب</p><nav><a href="#home">البداية</a><a href="#story">حكايتنا</a><a href="#gallery">ألبوم اللحظات</a><a href="#reasons">ليه إنتِ؟</a><a href="#letter">رسالتي</a><a href="#wishes">وعودي</a><a href="#your-note">أمنيتك</a><a href="#poetry">ركن الشعر</a><a href="#memories">حاجات بتفرّح</a><a href="#surprises">المفاجآت</a><a href="#secret">الصندوق السري</a><a href="#journey">رحلتنا</a><a href="#mood">اختاري مزاجك</a><a href="#dates">أفكار خروجات</a><a href="#quiz">لعبتنا</a><a href="#song">مكتبة الأغاني</a></nav><div class="offline-status" id="offlineStatus">جاري تجهيز المحتوى للاستخدام بدون إنترنت…</div><button class="btn" id="menuMusic">تشغيل / إيقاف الموسيقى ♫</button></aside>
+<header class="topbar"><a class="brand" href="#home">LILO <b>♥</b> YOUSSEF</a><nav class="nav"><a href="#story">حكايتنا</a><a href="#gallery">لحظات</a><a href="#reasons">ليه إنتِ؟</a><a href="#letter">رسالتي</a><a href="#wishes">وعودي</a><a href="#poetry">أشعار</a><a href="#surprises">مفاجآت</a><a href="#journey">رحلتنا</a><a href="#mood">مزاجك</a><a href="#quiz">لعبتنا</a><a href="#song">الموسيقى</a><a href="#universe">العالم الخاص</a><a href="#dreams">أحلامنا</a><a href="#messages">دفترنا</a></nav><button class="iconbtn menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button><div class="top-actions"><button class="iconbtn" id="musicBtn" title="تشغيل الموسيقى الهادئة">♫</button><button class="iconbtn" id="installBtn" title="تثبيت التطبيق" hidden>↓</button></div></header><div class="menu-backdrop" id="menuBackdrop"></div><aside class="mobile-menu" id="mobileMenu" aria-hidden="true"><div class="menu-head"><span class="brand">LILO <b>♥</b> YOUSSEF</span><button class="iconbtn" id="menuClose" aria-label="إغلاق القائمة">×</button></div><p class="menu-caption">عالم صغير معمول بحب</p><nav><a href="#home">البداية</a><a href="#story">حكايتنا</a><a href="#gallery">ألبوم اللحظات</a><a href="#reasons">ليه إنتِ؟</a><a href="#letter">رسالتي</a><a href="#wishes">وعودي</a><a href="#your-note">أمنيتك</a><a href="#poetry">ركن الشعر</a><a href="#memories">حاجات بتفرّح</a><a href="#surprises">المفاجآت</a><a href="#secret">الصندوق السري</a><a href="#journey">رحلتنا</a><a href="#mood">اختاري مزاجك</a><a href="#dates">أفكار خروجات</a><a href="#quiz">لعبتنا</a><a href="#song">مكتبة الأغاني</a></nav><div class="offline-status" id="offlineStatus">جاري تجهيز المحتوى للاستخدام بدون إنترنت…</div><button class="btn" id="menuMusic">تشغيل / إيقاف الموسيقى ♫</button></aside>
 <main>
 <section class="hero" id="home"><span class="spark s1">✧</span><span class="spark s2">♡</span><span class="spark s3">✦</span><span class="spark s4">✧</span><div class="hero-inner"><div class="eyebrow">✦ &nbsp; A NEW YEAR, A NEW CHAPTER &nbsp; ✦</div><h1 class="serif">Lilo <span>&</span><br>Youssef</h1><p class="hero-sub">إلى ليلو.. أجمل صدفة، وأحنّ اسم،<br>وأمنية نفسي أشوفها بتكبر مع كل سنة جديدة.</p><div class="hero-cta"><a class="btn primary" href="#letter">افتحي رسالتك يا ليلو ♡</a><a class="btn" href="#story">ابدئي الحكاية</a></div></div><div class="scrollhint">SCROLL TO OUR STORY</div></section>
 <section class="section" id="story"><div class="section-head"><div class="kicker">OUR STORY</div><h2>حكاية اسمين.. وقلب واحد</h2><p>مش لازم تكون الحكاية شبه الأفلام.. كفاية إنها تكون حقيقية، فيها اهتمام وضحكة ودعوة حلوة.</p></div><div class="story-grid"><div class="photo-card"><div class="photo-caption"><small>A LITTLE PLACE IN MY HEART</small><h3>مكانك محفوظ يا ليلو</h3></div></div><div class="glass story-copy"><h3>يا ليلو،</h3><p>يمكن الهدية دي شاشة وصور وكلام، لكن اللي وراها إحساس أكبر من أي تصميم. عملتلك عالم صغير باسمنا، علشان أول أيام السنة الجديدة تفتكري إن فيه حد اختار يفرحك ويعمل حاجة مخصوص علشان يشوف ابتسامتك.</p><p>نفسي السنة الجديدة تكون أحنّ عليكي، مليانة راحة ونجاح وضحك وأيام تستاهل تتحكي. وكل خطوة حلوة فيها تكون بداية لحاجة أجمل.</p><div class="signature">With love, Youssef ♡</div></div></div></section>
@@ -264,6 +307,44 @@ body:before{background:radial-gradient(ellipse at 12% 8%,rgba(115,53,86,.48),tra
 كل سنة وإنتِ في عيني
 أغلى من كل الكلام</div><div class="song-controls"><button class="btn primary" id="originalSongBtn">▶ شغّلي لحن الأغنية</button><button class="btn" id="originalSongStop">إيقاف</button></div><div class="song-status" id="originalSongStatus">اللحن يبدأ لما تضغطي تشغيل.</div><div class="music-hint">دي نسخة لحن آلي بدون غناء بشري مسجّل. نقدر نضيف تسجيل غنائي حقيقي لما يكون عندنا ملف صوتي أصلي.</div></article>
 </div></section>
+
+<section class="section" id="universe">
+ <div class="grand-wrap">
+  <div class="section-head"><div class="grand-kicker">THE PRIVATE UNIVERSE · 2027</div><h2 class="grand-title">مش مجرد موقع… ده عالم صغير معمول علشانك</h2><p>كل باب هنا يفتح تجربة مختلفة. اختاري المكان اللي نفسك تروحي له، وسيبي باقي الحكاية للمفاجآت.</p></div>
+  <div class="universe-panel"><div class="grand-kicker">WELCOME TO YOUR WORLD</div><h3 class="grand-title">أهلاً بيكي في عالم ليلو ♡</h3><p style="color:#decbd6;line-height:2;max-width:650px">مساحة للضحك، والكلام الحلو، والأمنيات، والذكريات اللي لسه هتتكتب. خدي راحتك ولفّي في كل ركن.</p>
+   <div class="universe-grid">
+    <a class="universe-link" href="#gallery"><div class="universe-symbol">✧</div><b>معرض اللحظات</b><span>صور وتفاصيل تستاهل تتشاف</span></a>
+    <a class="universe-link" href="#letter"><div class="universe-symbol">✉</div><b>رسالة من القلب</b><span>كلام مستني اللحظة المناسبة</span></a>
+    <a class="universe-link" href="#surprises"><div class="universe-symbol">✦</div><b>غرفة المفاجآت</b><span>كل مرة هتلاقي حاجة مختلفة</span></a>
+    <a class="universe-link" href="#song"><div class="universe-symbol">♫</div><b>عالم الموسيقى</b><span>ألحان وأغاني في مكان واحد</span></a>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="section" id="dreams">
+ <div class="grand-wrap">
+  <div class="section-head"><div class="grand-kicker">DREAMS & LITTLE PROMISES</div><h2>بوصلة الأحلام</h2><p>اختاري حلم أو إحساس نفسك توصلي له، وهتظهرلك رسالة صغيرة تشجعك تبدأي.</p></div>
+  <div class="grand-two">
+   <article class="grand-card"><div class="grand-kicker">PICK YOUR NORTH STAR</div><h3>إيه اللي قلبك محتاجه؟</h3><p>مفيش اختيار صغير أو كبير… المهم يكون حقيقي بالنسبالك.</p>
+    <div class="dream-buttons"><button type="button" data-dream="calm">راحة وهدوء</button><button type="button" data-dream="success">نجاح وطموح</button><button type="button" data-dream="travel">سفر وتجارب</button><button type="button" data-dream="joy">فرحة وضحك</button><button type="button" data-dream="love">حب واهتمام</button></div>
+    <div class="dream-result" id="dreamResult">اختاري أمنيتك، وخليها أول خطوة في طريقها ♡</div>
+   </article>
+   <article class="grand-card"><div class="grand-kicker">A LITTLE REMINDER</div><h3>رسالة لازم تفضلي فاكرها</h3><p>مش مطلوب منك تبقي مثالية، ولا تكسبي كل يوم. يكفي إنك تفضلي بتحاولي، وتدي لنفسك نفس الحنية اللي بتديها لغيرك.</p><div class="message-stack"><div class="message-row"><span>01</span> خدي وقتك… مفيش سباق.</div><div class="message-row"><span>02</span> أحلامك تستاهل المحاولة.</div><div class="message-row"><span>03</span> فرحتك مش رفاهية.</div></div></article>
+  </div>
+ </div>
+</section>
+<section class="section" id="messages">
+ <div class="grand-wrap">
+  <div class="section-head"><div class="grand-kicker">THE LITTLE MESSAGE VAULT</div><h2>دفترنا اللي بيكبر كل يوم</h2><p>اكتبي رسالة أو أمنية أو ذكرى تحبي ترجعي لها. هتتحفظ على نفس الجهاز اللي بتستخدميه.</p></div>
+  <div class="grand-card" style="max-width:850px;margin:auto">
+   <label for="grandNote" style="display:block;color:#f6d7e5;margin-bottom:10px">سيبي سطر من قلبك</label>
+   <textarea class="grand-input" id="grandNote" rows="3" maxlength="500" placeholder="اكتبي هنا…"></textarea>
+   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn primary" type="button" id="saveGrandNote">احفظي الرسالة ♡</button><button class="btn" type="button" id="clearGrandNotes">امسحي الدفتر</button></div>
+   <div class="grand-note-list" id="grandNoteList"></div>
+   <p class="grand-footnote">الرسائل محفوظة محليًا في المتصفح وليست متزامنة بين الأجهزة أو مرئية للطرف الآخر.</p>
+  </div>
+ </div>
+</section>
 </main><div id="lightbox"><button class="btn" id="closeLightbox">إغلاق ✕</button><img alt="صورة من ألبوم ليلو ويوسف"></div><div class="progressline" id="progressline"></div><button class="floating-heart" id="floatingHeart" aria-label="قلوب">♡</button><footer class="footer"><div class="brand">LILO <b>♥</b> YOUSSEF</div><p>اتعملت بحب مخصوص ليكي · New Year 2027</p><div style="font-size:24px;color:#ed9cba;margin-top:12px">♡</div><p>Made with love by Youssef</p></footer><div class="toast" id="toast"></div>
 <script>
 const $=s=>document.querySelector(s);
@@ -297,5 +378,18 @@ document.addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});
 (()=>{const menu=document.getElementById('mobileMenu'),back=document.getElementById('menuBackdrop'),toggle=document.getElementById('menuToggle'),close=document.getElementById('menuClose');if(!menu||!toggle)return;function set(open){menu.classList.toggle('open',open);back.classList.toggle('show',open);menu.setAttribute('aria-hidden',String(!open));toggle.setAttribute('aria-expanded',String(open));document.body.style.overflow=open?'hidden':''}toggle.addEventListener('click',()=>set(!menu.classList.contains('open')));close.addEventListener('click',()=>set(false));back.addEventListener('click',()=>set(false));menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});document.getElementById('menuMusic').addEventListener('click',()=>document.getElementById('musicBtn').click())})();function updateOfflineStatus(){const el=document.getElementById('offlineStatus');if(!el)return;const online=navigator.onLine;el.textContent=online?'أنتِ متصلة. الصور والخلفيات التي تم تحميلها ستظل متاحة بدون إنترنت.':'أنتِ الآن بدون إنترنت — افتحي الأقسام والمحتوى المحفوظ على الجهاز.';el.classList.toggle('online',online);el.classList.toggle('offline',!online)}window.addEventListener('online',updateOfflineStatus);window.addEventListener('offline',updateOfflineStatus);updateOfflineStatus();
 /* Original Lilo theme: lightweight Web Audio melody, starts only after a tap. */
 (()=>{const play=document.getElementById('originalSongBtn'),stop=document.getElementById('originalSongStop'),status=document.getElementById('originalSongStatus'),disc=document.getElementById('songDisc'),bars=document.getElementById('songBars');if(!play||!stop)return;let ctx=null,timer=null,index=0,active=false;const melody=[523.25,587.33,659.25,783.99,698.46,659.25,587.33,523.25,440,523.25,587.33,659.25,587.33,523.25,493.88,440];function note(freq,at,duration){const osc=ctx.createOscillator(),gain=ctx.createGain();osc.type='sine';osc.frequency.setValueAtTime(freq,at);gain.gain.setValueAtTime(.0001,at);gain.gain.exponentialRampToValueAtTime(.065,at+.06);gain.gain.exponentialRampToValueAtTime(.0001,at+duration);osc.connect(gain);gain.connect(ctx.destination);osc.start(at);osc.stop(at+duration+.03);const overtone=ctx.createOscillator(),og=ctx.createGain();overtone.type='triangle';overtone.frequency.setValueAtTime(freq*2,at);og.gain.setValueAtTime(.0001,at);og.gain.exponentialRampToValueAtTime(.012,at+.06);og.gain.exponentialRampToValueAtTime(.0001,at+duration*.75);overtone.connect(og);og.connect(ctx.destination);overtone.start(at);overtone.stop(at+duration)}function step(){if(!active)return;const now=ctx.currentTime;const f=melody[index%melody.length];note(f,now,.52);if(index%4===0)note(f/2,now,.8);index++;}function start(){if(active)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC){status.textContent='المتصفح لا يدعم تشغيل اللحن.';return}ctx=ctx||new AC();ctx.resume();active=true;step();timer=setInterval(step,560);play.textContent='Ⅱ إيقاف مؤقت';status.textContent='اللحن شغّال… من يوسف لليلو ♡';disc.classList.add('playing');bars.classList.add('active')}function pause(){active=false;clearInterval(timer);timer=null;if(ctx)ctx.suspend();play.textContent='▶ كمّلي اللحن';status.textContent='اللحن متوقف مؤقتًا.';disc.classList.remove('playing');bars.classList.remove('active')}play.addEventListener('click',()=>active?pause():start());stop.addEventListener('click',()=>{pause();index=0;if(ctx)ctx.suspend();play.textContent='▶ شغّلي لحن الأغنية';status.textContent='اللحن اتوقف. تقدري تشغليه من البداية.'})})();
+
+
+/* GRAND REBUILD interactions */
+(()=> {
+ const dreamCopy={calm:'أتمنالك سلام داخلي يخلّي كل حاجة أهدى، ووقت تعرفي فيه تسمعي نفسك وتختاري راحتك.',success:'كل خطوة صغيرة بتقربيكي من حلم كبير. ابدئي من مكانك، وافتكري إن تعبك له قيمة.',travel:'العالم واسع ولسه فيه أماكن كتير مستنياكي. خلي فضولك أكبر من خوفك، وخلي التجربة ذكرى حلوة.',joy:'أتمنالك ضحكة من القلب، وأيام خفيفة، ومفاجآت حلوة تيجي من غير ميعاد.',love:'أتمنالك حب واضح، واهتمام صادق، وطمأنينة تخلي قلبك مرتاح.'};
+ document.querySelectorAll('[data-dream]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-dream]').forEach(x=>x.classList.remove('active'));b.classList.add('active');const out=document.getElementById('dreamResult');if(out)out.textContent=dreamCopy[b.dataset.dream]||'كل أمنية حلوة تستاهل فرصة.'}));
+ const field=document.getElementById('grandNote'),list=document.getElementById('grandNoteList');
+ if(field&&list){
+  const key='lilo-grand-notes-v1';let items=[];try{items=JSON.parse(localStorage.getItem(key)||'[]');if(!Array.isArray(items))items=[]}catch(_){items=[]}
+  const render=()=>{list.innerHTML='';if(!items.length){const empty=document.createElement('p');empty.className='grand-footnote';empty.textContent='لسه الدفتر فاضي… أول رسالة مستنياكي.';list.append(empty);return}items.slice().reverse().forEach((value)=>{const row=document.createElement('div');row.className='grand-note';row.textContent=value;list.append(row)})};
+  render();document.getElementById('saveGrandNote').addEventListener('click',()=>{const value=field.value.trim();if(!value){toast('اكتبي رسالة الأول ♡');return}items.push(value);items=items.slice(-30);try{localStorage.setItem(key,JSON.stringify(items));field.value='';render();toast('رسالتك اتحفظت في الدفتر ♡')}catch(_){toast('المساحة مش متاحة للحفظ على الجهاز')}});document.getElementById('clearGrandNotes').addEventListener('click',()=>{if(!items.length)return;items=[];localStorage.removeItem(key);render();toast('الدفتر بقى فاضي من جديد')});
+ }
+})();
 
 </script></body></html>
