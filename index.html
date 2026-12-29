@@ -176,13 +176,35 @@ body:after{background:radial-gradient(ellipse at 50% 0,transparent 0,rgba(5,4,12
 </div><div class="glass interactive-panel" style="margin-top:22px"><div class="kicker">A RANDOM NOTE</div><div class="compliment" id="surpriseText">يا ليلو.. وجودك يستاهل احتفال صغير كل يوم ♡</div><button class="btn primary" id="anotherNote">مفاجأة تانية</button></div></section>
 <section class="section" id="secret"><div class="section-head"><div class="kicker">JUST BETWEEN US</div><h2>صندوق سرّي صغير</h2><p>فيه مفاجأة مخبّية.. جرّبي الكود اللي يوسف يديهولك.</p></div><div class="glass secret-box"><div style="font-size:43px;color:#f3a6c4">🔐</div><h3 style="color:#ffe2ed">الكود السري</h3><input id="secretCode" type="password" inputmode="numeric" placeholder="اكتبي الكود هنا" aria-label="الكود السري"><br><button class="btn primary" id="unlock">افتحي المفاجأة</button><div class="secret-result" id="secretResult"></div></div></section>
 
-<section class="section" id="song">
- <div class="section-head"><div class="kicker">A SONG MADE FOR YOU</div><h2>أغنية يوسف لليلو</h2><p>مش مجرد موسيقى في الخلفية… دي كلمات مخصوصة ليكي، من يوسف.</p></div>
- <div class="song-shell">
-  <article class="song-card">
-   <div class="song-label">ORIGINAL · YOUSSEF TO LILO</div>
-   <h3 class="song-title">أول حكاية</h3>
-   <div class="song-copy">يا ليلو يا أول حكاية
+
+<section class="section new-section" id="journey"><div class="section-head"><div class="kicker">OUR LITTLE JOURNEY</div><h2>رحلة حكايتنا</h2><p>مش بنحكي ذكريات حصلت وإحنا لسه ماكتبناهاش… دي محطات وأمنيات نقدر نعيشها ونضيفها لحكايتنا.</p></div><div class="timeline">
+<div class="timeline-item"><div class="timeline-date">CHAPTER 01</div><div><h3>أول صفحة</h3><p>كل حكاية حلوة بتبدأ بخطوة صغيرة، وكلمة تفتح باب لحكاية أطول.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">CHAPTER 02</div><div><h3>تفاصيل تستاهل تتلاحظ</h3><p>رسالة في نص اليوم، ضحكة من القلب، وسؤال بسيط: يومك عامل إيه؟</p></div></div>
+<div class="timeline-item"><div class="timeline-date">CHAPTER 03</div><div><h3>أيام نحب نفتكرها</h3><p>صور، أماكن، أغاني، ومواقف صغيرة تتحول مع الوقت لحاجات غالية.</p></div></div>
+<div class="timeline-item"><div class="timeline-date">CHAPTER 04</div><div><h3>لسه في صفحات جاية</h3><p>أحلام جديدة وتجارب وضحك ومفاجآت… والباقي نكتبه سوا يوم بيوم.</p></div></div>
+</div></section>
+<section class="section new-section" id="mood"><div class="section-head"><div class="kicker">HOW IS YOUR HEART TODAY?</div><h2>اختاري مزاجك يا ليلو</h2><p>اختاري الحالة اللي شبه يومك، وخدي رسالة صغيرة من يوسف.</p></div><div class="mood-grid">
+<button class="mood-card" data-mood="happy"><div class="symbol">☀</div><h3>مبسوطة</h3><p>عايزة أحتفل وأضحك.</p></button>
+<button class="mood-card" data-mood="tired"><div class="symbol">☁</div><h3>تعبانة</h3><p>محتاجة هدوء وراحة.</p></button>
+<button class="mood-card" data-mood="dream"><div class="symbol">✦</div><h3>بحلم</h3><p>نفسي أحقق حاجات كتير.</p></button>
+<button class="mood-card" data-mood="miss"><div class="symbol">♡</div><h3>محتاجة كلمة حلوة</h3><p>عايزة أسمع حاجة تطمّن قلبي.</p></button>
+<button class="mood-card" data-mood="angry"><div class="symbol">🌧</div><h3>متضايقة</h3><p>مش أحسن يوم عندي.</p></button>
+<button class="mood-card" data-mood="random"><div class="symbol">❀</div><h3>فاجئني</h3><p>اختارلي رسالة من غير ما أعرف.</p></button>
+</div><div class="choice-result" id="moodResult">رسالتك هتظهر هنا… اختاري إحساسك الأول ♡</div></section>
+<section class="section new-section" id="dates"><div class="section-head"><div class="kicker">LITTLE PLANS & BIG SMILES</div><h2>أفكار ليوم حلو</h2><p>اقتراحات بسيطة نقدر نحولها ليوم مميز في أي وقت.</p></div><div class="date-grid">
+<article class="date-card"><div class="symbol">☕</div><h3>قعدة هادية</h3><p>مشروب بتحبيه، مكان رايق، وكلام من غير استعجال.</p></article>
+<article class="date-card"><div class="symbol">🌅</div><h3>وقت الغروب</h3><p>نتمشى شوية ونشوف السما وهي بتغير ألوانها.</p></article>
+<article class="date-card"><div class="symbol">🎬</div><h3>ليلة فيلم</h3><p>فيلم لطيف وسناكس واختيار الفيلم يبقى بالنص.</p></article>
+<article class="date-card"><div class="symbol">🌹</div><h3>مفاجأة ورد</h3><p>وردة من غير مناسبة ورسالة صغيرة معاها.</p></article>
+<article class="date-card"><div class="symbol">📷</div><h3>يوم صور</h3><p>نحتفظ بصور للحاجات العادية قبل اللحظات الكبيرة.</p></article>
+<article class="date-card"><div class="symbol">🎶</div><h3>مشوار على أغنية</h3><p>نختار أغاني ونخلي الطريق جزء من الحكاية.</p></article>
+</div></section>
+<section class="section new-section" id="quiz"><div class="section-head"><div class="kicker">A LITTLE GAME FOR TWO</div><h2>لعبتنا الصغيرة</h2><p>أسئلة خفيفة، مفيش إجابة غلط… اختاري اللي شبهك.</p></div><div class="quiz-box"><div class="kicker" id="quizCount">QUESTION 01 / 05</div><div class="quiz-question" id="quizQuestion">لو عندك يوم فاضي تمامًا، تحبي تقضيه إزاي؟</div><div class="quiz-options" id="quizOptions"><button class="quiz-answer">خروجة ومغامرة</button><button class="quiz-answer">قعدة هادية</button><button class="quiz-answer">فيلم وأكل حلو</button></div><div class="quiz-feedback" id="quizFeedback">اختاري إجابة علشان نكمل اللعبة ♡</div><button class="btn primary" id="nextQuiz" style="margin-top:12px" hidden>السؤال اللي بعده</button></div></section>
+<section class="section" id="song"><div class="section-head"><div class="kicker">MUSIC FOR OUR LITTLE WORLD</div><h2>مكتبة الأغاني</h2><p>اختاري أغنية، شغّليها من المصدر الرسمي، وخلي الموسيقى تكمل أجواء الموقع.</p></div>
+<div class="music-room">
+<article class="music-panel"><div class="song-label">TAMER HOSNY · 2026 ALBUM</div><h3 style="font-size:25px">مش هتتكرر — تامر حسني</h3><p>ألبوم 14 أغنية من تامر حسني. المشغّل الرسمي بيفتحلك قائمة الألبوم كاملة؛ اختاري الأغنية اللي تحبيها من جوّاه.</p><iframe title="Tamer Hosny Mesh Hatkarar album" src="https://open.spotify.com/embed/album/0G3D7qNBsbUPLgxl2WhiXn?utm_source=generator&theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe><div class="music-hint">التشغيل الكامل بيتم من Spotify، وقد يحتاج تسجيل دخول أو تطبيق Spotify حسب جهازك. الموقع مش بيحمّل أو ينسخ ملفات الأغاني.</div><div class="music-actions"><a class="btn primary" href="https://open.spotify.com/album/0G3D7qNBsbUPLgxl2WhiXn" target="_blank" rel="noopener">افتحي الألبوم كاملًا</a><a class="btn" href="https://www.youtube.com/@TamerHosny" target="_blank" rel="noopener">قناة تامر الرسمية</a></div>
+<div class="album-tracks"><div class="track-name"><span>01</span> بنت مين</div><div class="track-name"><span>02</span> وش الخير</div><div class="track-name"><span>03</span> يا خسارتنا</div><div class="track-name"><span>04</span> ما تيجي</div><div class="track-name"><span>05</span> مولعينها</div><div class="track-name"><span>06</span> عايزك توعديني</div><div class="track-name"><span>07</span> قال فاكرني</div><div class="track-name"><span>08</span> مش هتكرر</div><div class="track-name"><span>09</span> في القلب أنت</div><div class="track-name"><span>10</span> ماتمشيش</div><div class="track-name"><span>11</span> بعيش على الذكرى</div><div class="track-name"><span>12</span> دهب إشرة</div><div class="track-name"><span>13</span> متأثر بغيابه</div><div class="track-name"><span>14</span> اتحامى فيا</div></div></article>
+<article class="music-panel"><div class="song-label">ORIGINAL · YOUSSEF TO LILO</div><h3 style="font-size:25px">أغنية «أول حكاية»</h3><p>كلمات أصلية مخصوص لليلو، ومعاها لحن بيانو إلكتروني بسيط من داخل الموقع.</p><div class="original-lyrics">يا ليلو يا أول حكاية
 يا ضحكة بتنوّر ليا
 لو يومي يطوّل ويتعبني
 صوتك يرجّع روحي ليا
@@ -195,27 +217,8 @@ body:after{background:radial-gradient(ellipse at 50% 0,transparent 0,rgba(5,4,12
 يا ليلو يا أجمل صدفة
 يا معنى حلو وسط الزحام
 كل سنة وإنتِ في عيني
-أغلى من كل الكلام
-
-وإن مرّ بينا ألف يوم
-يفضل في قلبي نفس المكان
-إنتِ الحكاية والفرحة
-وأنا بكتبلك بالأمان</div>
-   <div class="song-controls"><button class="btn primary" id="originalSongBtn">▶ شغّلي لحن الأغنية</button><button class="btn" id="originalSongStop">إيقاف</button></div>
-   <div class="song-status" id="originalSongStatus">لحن بيانو إلكتروني أصلي بيتولد داخل الموقع — اضغطي تشغيل.</div>
-   <div class="song-footnote">ملحوظة: النسخة دي لحن آلي تجريبي من غير غناء بشري مسجّل. الكلمات أصلية ومكتوبة لليلو.</div>
-  </article>
-  <article class="song-card" style="text-align:center">
-   <div class="song-label">A LITTLE MOMENT FOR TWO</div>
-   <div class="song-disc" id="songDisc"></div>
-   <div class="song-bars" id="songBars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-   <h3 style="color:#ffe5ef;margin:0">لحنتك الخاصة</h3>
-   <p style="color:#d8c1ce;font-size:13px;line-height:1.9">خدي لحظة هادية واسمعي اللحن مع الكلام.</p>
-   <div class="external-track"><p><strong>Romantic Piano</strong><br>AtlasAudio · مقطوعة رومانسية خارجية</p><a href="https://pixabay.com/music/solo-piano-romantic-piano-625734/" target="_blank" rel="noopener">استمعي من Pixabay ↗</a></div>
-   <div class="song-footnote">المقطوعة الخارجية متاحة على Pixabay بموجب Content License. التشغيل من صفحة صاحب المقطوعة، وليس ملفًا مستضافًا داخل الموقع.</div>
-  </article>
- </div>
-</section>
+أغلى من كل الكلام</div><div class="song-controls"><button class="btn primary" id="originalSongBtn">▶ شغّلي لحن الأغنية</button><button class="btn" id="originalSongStop">إيقاف</button></div><div class="song-status" id="originalSongStatus">اللحن يبدأ لما تضغطي تشغيل.</div><div class="music-hint">دي نسخة لحن آلي بدون غناء بشري مسجّل. نقدر نضيف تسجيل غنائي حقيقي لما يكون عندنا ملف صوتي أصلي.</div></article>
+</div></section>
 </main><div id="lightbox"><button class="btn" id="closeLightbox">إغلاق ✕</button><img alt="صورة من ألبوم ليلو ويوسف"></div><div class="progressline" id="progressline"></div><button class="floating-heart" id="floatingHeart" aria-label="قلوب">♡</button><footer class="footer"><div class="brand">LILO <b>♥</b> YOUSSEF</div><p>اتعملت بحب مخصوص ليكي · New Year 2027</p><div style="font-size:24px;color:#ed9cba;margin-top:12px">♡</div><p>Made with love by Youssef</p></footer><div class="toast" id="toast"></div>
 <script>
 const $=s=>document.querySelector(s);setTimeout(()=>$('#intro').classList.add('done'),5000);
